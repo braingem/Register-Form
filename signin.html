@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In Form</title>
+    <!-- Font Awesome Icon Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="sign-bar">
+        <!-- Form title -->
+        <h1>Sign In</h1>
+        <hr>
+        <!-- Form structure -->
+        <form>
+            <!-- Email field -->
+            <label for="email-id">
+                <i class="fas fa-envelope"></i>Email
+            </label>
+            <input type="email" id="email-id" name="email-id" placeholder="example@gmail.com" required>
+
+            <!-- Password field -->
+            <label for="psw">
+                <i class="fas fa-lock"></i>Password
+            </label>
+            <input type="password" id="psw" name="psw" placeholder="Enter your password" required>
+
+            <!-- Submit button -->
+            <div class="btn">
+                <button type="submit" class="sign-btn">
+                    <b>Login</b>
+                </button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling for alignment and padding */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #fafafa;
+    font-family: Arial, sans-serif;
+}
+
+/* Sign-in container styling */
+.sign-bar {
+    padding: 20px;
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #fafafa;
+    box-shadow: 2px 7px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Title styling */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    text-shadow: 2px 2px rgb(219, 212, 212);
+}
+
+/* Horizontal rule for separation */
+hr {
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* Input field styling */
+input[type=email], 
+input[type=password] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background-color: rgba(248, 255, 252, 0.966); 
+    border: 1px solid rgba(88, 85, 85,0.6);
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Focus effect for input fields */
+input[type=email]:focus, 
+input[type=password]:focus {
+    background-color: #f0f8ff;
+    border-color: #04AA6D;
+    outline: none;
+}
+
+/* Button styling */
+.btn {
+    text-align: center;
+}
+
+.sign-btn {
+    padding: 12px 20px;
+    width: 100%;
+    background-color:  #04aa6de7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Hover effect for button */
+.sign-btn:hover {
+    background-color:#79d1b1;
+}
+
+/* Label and icon styling */
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+label i {
+    margin-right: 8px;
+    color: #04AA6D;
+
+}

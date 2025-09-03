@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Register Form</h1>
+        <hr>
+        <form autocomplete="off">
+            <label for="email-id"><i class="fas fa-envelope"></i> <b>Email</b></label>
+            <input type="email" id="email-id" name="email-id" placeholder="Enter your email" required>
+
+            <label for="psw"><i class="fas fa-lock"></i> <b>Password</b></label>
+            <input type="password" id="psw" name="psw" placeholder="Enter your password" required>
+
+            <label for="psw-re"><i class="fas fa-lock"></i> <b>Repeat Password</b></label>
+            <input type="password" id="psw-re" name="psw-re" placeholder="Repeat your password" required>
+
+            <hr>
+            <div class="terms-policy">
+                <p><b>By creating an account, you agree to our</b> <a href="termspolicy.html">Terms and Policy</a>.</p>
+                <button type="submit" class="registerbtn"><i class="fas fa-user"></i> Register</button>
+            </div>
+
+            <div class="signin">
+                <p><b>Already have an account?</b> <a href="signin.html">Sign in</a></p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
